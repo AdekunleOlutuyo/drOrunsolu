@@ -61,14 +61,17 @@ document
       _captcha: "false",
     };
     try {
-      const r = await fetch("https://formsubmit.co/ajax/olutuyo80@gmail.com", {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          Accept: "application/json",
+      const r = await fetch(
+        "https://formsubmit.co/ajax/50e2476eac6545585427d379f20b5e49",
+        {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            Accept: "application/json",
+          },
+          body: JSON.stringify(payload),
         },
-        body: JSON.stringify(payload),
-      });
+      );
       const d = await r.json();
       if (!r.ok || d.success === false) throw new Error();
       closeModal();
